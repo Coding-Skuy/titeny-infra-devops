@@ -1,5 +1,7 @@
 # titeny-infra-devops
 
+> **Core bisnis Titeny:** Titeny adalah platform AI yang mengubah data menjadi wawasan dan prediksi untuk dipakai kelima divisi lain: Lumbung, TitipO, Pasaree, Pawonee, dan Pedaree. [Selengkapnya](https://github.com/Coding-Skuy/Titeny-TownHall/blob/main/platform/versions/v1.0.1/BRD/00-ikhtisar.md).
+
 Infrastruktur dan DevOps divisi **Titeny (AI Insight)**, org **Coding-Skuy**. Berisi **job terjadwal** dan pengelolaan **secrets**.
 
 Ekosistem: [Titeny-TownHall](https://github.com/Coding-Skuy/Titeny-TownHall).
